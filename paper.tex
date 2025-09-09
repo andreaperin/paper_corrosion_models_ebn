@@ -28,26 +28,20 @@
 \usepackage{makecell}
 \usepackage{caption}
 
-% Zio's formatting
-\usepackage{setspace}
-\usepackage{fancyhdr}
-\usepackage{tikz}
-\usepackage[a4paper,top=2cm,bottom=2.5cm,left=2.5cm,right=2.5cm]{geometry}
-
 \usepackage[symbol]{footmisc}
 \def\correspondingauthor{\footnote{Corresponding author: \texttt{enrico.zio@polimi.it}}}
 
 \usepackage[
-    backend=biber,
-    style=numeric-comp,
-    sorting=none,
-    maxnames=8,
-    minnames=3,
-    maxcitenames=2,
-    mincitenames=1,
-    abbreviate=false,
-    giveninits=true,
-    date=year
+backend=biber,
+style=numeric-comp,
+sorting=none,
+maxnames=8,
+minnames=3,
+maxcitenames=2,
+mincitenames=1,
+abbreviate=false,
+giveninits=true,
+date=year
 ]{biblatex}
 \addbibresource{mybibfile.bib}
 \providecommand{\keywords}[1]{\textbf{\textit{Keywords---}} #1}
@@ -102,27 +96,27 @@
 \keywords{radioactive waste disposal, concrete structure, chemical corrosion, climate change, structural reliability analysis, risk assessment, enhanced Bayesian networks, imprecise probability}
 
 \section{Introduction}\label{introduction}
-    \input{sections/introduction.tex}
+\input{sections/introduction.tex}
 
 \section{eBN-based Modelling Framework}\label{ebn}
-    \input{sections/ebn.tex}
-    
+\input{sections/ebn.tex}
+
 \section{Case Study}\label{caseofstudy}
-    \input{sections/casestudy.tex}
+\input{sections/casestudy.tex}
 
 \section{Results \& Discussions}\label{results}
-    \input{sections/results.tex}
-    % \subsection{Sensitivity Analysis of Concrete Corrosion Models}
-    % \subsection{Exceedance Probabilities for Corrosion}
+\input{sections/results.tex}
+% \subsection{Sensitivity Analysis of Concrete Corrosion Models}
+% \subsection{Exceedance Probabilities for Corrosion}
 \section{Conclusions}\label{conclusions}
-    \input{sections/conclusions.tex}
+\input{sections/conclusions.tex}
 
 \section{Acknowledgement}\label{Acknowledgement}
-    \input{sections/acknowledgement.tex}
+\input{sections/acknowledgement.tex}
 \newpage
 
 \appendix
-    \input{sections/appendices}
+\input{sections/appendices}
 \newpage
 
 \printbibliography{}
