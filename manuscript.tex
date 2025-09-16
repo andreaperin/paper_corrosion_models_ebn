@@ -1,4 +1,4 @@
-\documentclass[preprint,12pt,authoryear]{elsarticle}
+\documentclass[review,12pt,number]{elsarticle}
 \usepackage{array}
 \newcolumntype{P}[1]{>{\centering\arraybackslash}p{#1}}
 \usepackage{float}
@@ -7,7 +7,7 @@
 \usepackage{siunitx}
 \usepackage{underscore} % Allows underscores in text and better handling
 \usepackage[T1]{fontenc}
-%\usepackage{lineno,hyperref}
+\usepackage{lineno,hyperref}
 \usepackage{subcaption}
 \captionsetup{compatibility=false}
 \usepackage{mathtools}
@@ -67,6 +67,8 @@ radioactive waste disposal \sep concrete structure \sep chemical corrosion \sep 
 
 \end{frontmatter}
 
+\linenumbers
+
 \section{Introduction}\label{introduction}
 \input{sections/introduction.tex}
 
@@ -90,7 +92,7 @@ radioactive waste disposal \sep concrete structure \sep chemical corrosion \sep 
 \input{sections/appendices}
 \newpage
 
-\bibliographystyle{elsarticle-harv}
+\bibliographystyle{model3-num-names.bst}
 \bibliography{mybibfile}
 
 \end{document}
