@@ -10,7 +10,7 @@ Non-root nodes have a CPT determined by the combination of the probabilities of 
 In a traditional BN, each node represents a discrete random variable that can take on a finite number of mutually exclusive and collectively exhaustive states.
 For instance, root nodes \textit{A} and  \textit{B}, as well as node \textit{D} in the network depicted in Fig.~\ref{1_ebn_example}, fall into this category.
 These nodes are referred to as discrete nodes, and their CPTs are defined using precise probability values, as illustrated in Table~\ref{1_example_CPTs}.
-The traditional BN framework is extensively discussed in the work of \citep{pearl1988probabilistic}, and its application to reliability analysis is examined in detail in the study by \citep{langseth_bayesian_2007}.
+The traditional BN framework is extensively discussed in the work of \cite{pearl1988probabilistic}, and its application to reliability analysis is examined in detail in the study by \cite{langseth_bayesian_2007}.
 % These methodologies have been widely adopted in various domains, including risk assessment and decision-making under uncertainty. \\
 The eBN framework here proposed is capable of handling continuous nodes, which are nodes associated with continuous random variables and, consequently, an infinite number of possible states.
 The CPT of such nodes is defined using a probability density function (PDF) when the node is a root node, and using a conditional PDF when the node has one or more discrete parents.
@@ -85,7 +85,7 @@ The eBN framework retains the core advantages of traditional BNs, such as the ab
 eBNs further enhance modelling capabilities by incorporating aleatoric uncertainties through the inclusion of continuous nodes.
 This addition allows for a more robust and realistic representation of uncertain phenomena, thereby improving the model's ability to reflect real-world complexities.\\
 
-Let $\mathbf{Y} = \{Y_1, \ldots, Y_{n_Y}\}$ represent the collection of discrete nodes in the eBN, where each $Y_i$ is a discrete random variable with $k_i$ possible states $\{y_i^1, \ldots, y_i^{k_i}\}$, and let $\mathbf{X} = \{\mathbf{X}_1, \ldots, \mathbf{X}_{n_X}\}$ denote the collection of continuous nodes, where each $\mathbf{X}_i$ is associated with a set of continuous random variables, $\mathbf{X}_i = \{X_{i,1}, \ldots, X_{i,n_i}\}$. The joint distribution function of the system can, then, be expressed through the factorization given in Eq.~\ref{2:factorization_ebn}; this mathematical formulation, combined with the application of structural reliability methods (SRMs) to compute joint probability measures in networks with continuous parents, is detailed in the work of \citep{straub_bayesian_2010}:
+Let $\mathbf{Y} = \{Y_1, \ldots, Y_{n_Y}\}$ represent the collection of discrete nodes in the eBN, where each $Y_i$ is a discrete random variable with $k_i$ possible states $\{y_i^1, \ldots, y_i^{k_i}\}$, and let $\mathbf{X} = \{\mathbf{X}_1, \ldots, \mathbf{X}_{n_X}\}$ denote the collection of continuous nodes, where each $\mathbf{X}_i$ is associated with a set of continuous random variables, $\mathbf{X}_i = \{X_{i,1}, \ldots, X_{i,n_i}\}$. The joint distribution function of the system can, then, be expressed through the factorization given in Eq.~\ref{2:factorization_ebn}; this mathematical formulation, combined with the application of structural reliability methods (SRMs) to compute joint probability measures in networks with continuous parents, is detailed in the work of \cite{straub_bayesian_2010}:
 
 \begin{equation}
     \label{2:factorization_ebn}
@@ -185,7 +185,7 @@ Therefore, eBN integrates classical probabilistic modelling with structural reli
 In the current eBN framework, only aleatoric uncertainties are explicitly considered, represented by univariate PDFs, whereas discrete nodes are assigned crisp probability values.
 However, in real-world applications, both probability distributions and probability assignments often rely on subjective expert judgments and possibly only incomplete or limited data.
 This reliance on subjective probabilities arises from different factors, such as the inherent impossibility to estimate some system parameters and the difficulty in obtaining relevant informative data.
-To address this challenge, imprecise probability theory provides a robust and flexible mathematical framework~\citep{beer_imprecise_2013-1} for modelling epistemic uncertainties.
+To address this challenge, imprecise probability theory provides a robust and flexible mathematical framework~\cite{beer_imprecise_2013-1} for modelling epistemic uncertainties.
 These uncertainties stem from sources such as conflicting expert opinions, sparse or incomplete datasets, measurement errors and general knowledge gaps that are common in many engineering and decision-making contexts.
 An eBN that incorporates imprecise probabilities will be referred to as an imprecise eBN throughout the remainder of this paper, enabling more accurate representations of uncertainty in complex systems.
 
@@ -300,4 +300,4 @@ Consequently, solving the inference problem for the reduced CN (rCN) of an impre
     \end{center}
 \end{table}
 
-The examples previously discussed, along with the case study and results presented in the following sections, have been implemented using the Julia library \textit{EnhancedBayesianNetworks.jl}~\citep{ebn.jl}.
+The examples previously discussed, along with the case study and results presented in the following sections, have been implemented using the Julia library \textit{EnhancedBayesianNetworks.jl}~\citep{Enhancedbayesiannetworks.jl}.
